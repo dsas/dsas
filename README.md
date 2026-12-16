@@ -13,11 +13,11 @@ const dsas = {
 ### Writing
 📝 I occasionally write on [deansas.org](https://deansas.org):
 <!-- BLOG-POST-LIST:START -->
+- [We built Spotify Wrapped for work](https://deansas.org/2026/12/15/we-built-spotify-wrapped-for-work/)
 - [[No Title] - Post](https://deansas.org/2026/12/03/1409/)
 - [Ninety-three days](https://deansas.org/2026/09/20/ninety-three-days/)
 - [My First Bike Tour](https://deansas.org/2026/08/10/my-first-bike-tour/)
 - [Shipping Something Fun](https://deansas.org/2026/05/22/shipping-something-fun/)
-- [My favourite local ride](https://deansas.org/2026/02/16/my-favourite-local-ride/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Stats
